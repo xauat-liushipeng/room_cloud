@@ -1,0 +1,53 @@
+input_path: A1-左-整体.las
+output_dir: outputs/a1_left
+sample_seed: 42
+
+preprocess:
+  voxel_size: 0.05
+  max_points: 900000
+  remove_statistical_outliers: true
+  outlier_nb_neighbors: 24
+  outlier_std_ratio: 2.0
+
+normals:
+  radius: 0.18
+  max_nn: 32
+
+semantics:
+  horizontal_normal_z: 0.92
+  vertical_normal_z: 0.25
+  floor_percentile: 0.10
+  ceiling_percentile: 0.90
+  floor_band: 0.18
+  ceiling_band: 0.18
+
+direction:
+  num_bins: 4
+  histogram_bins: 180
+  min_wall_points: 5000
+
+planes:
+  distance_threshold: 0.03
+  ransac_n: 3
+  num_iterations: 1200
+  min_plane_points: 1500
+  max_planes: 64
+  dbscan_eps: 0.20
+  dbscan_min_points: 120
+  vertical_normal_z_max: 0.25
+  assign_unclustered_to_nearest: true
+
+boundary:
+  radius: 0.14
+  min_foreign_ratio: 0.20
+  chunk_size: 20000
+
+bim:
+  mesh_path: 十层土建模型/十层土建模型.fbx
+  run_alignment: true
+  sample_points: 200000
+  icp_distance_threshold: 0.30
+
+evaluation:
+  reference_root: A1-左
+  match_radius: 0.05
