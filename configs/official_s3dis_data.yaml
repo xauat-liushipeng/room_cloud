@@ -1,0 +1,5 @@
+zip_path: data/S3DIS/Stanford Large-Scale Indoor Spaces 3D Dataset/Stanford3dDataset_v1.2.zip
+extract_root: data/S3DIS/extracted
+output_root: third_party/superpoint_transformer/data/s3dis
+extra_output_roots:
+  - third_party/superpoint_transformer/data/s3disroom

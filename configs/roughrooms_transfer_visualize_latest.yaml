@@ -1,0 +1,7 @@
+prediction_h5: third_party/superpoint_transformer/logs/paper_roughrooms_ablation_dc_ba_eval/predictions/test/0/batch_0.h5
+output_dir: outputs/paper_roughrooms_ablation_dc_ba_viz
+dataset: roughrooms
+title: paper_roughrooms_ablation_dc_ba
+max_points: 120000
+voxel: null
+raw_room_dir: third_party/superpoint_transformer/data/roughrooms/raw/right/room_000

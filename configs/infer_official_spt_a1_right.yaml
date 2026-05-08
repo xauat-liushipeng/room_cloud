@@ -1,0 +1,8 @@
+checkpoint_path: third_party/superpoint_transformer/logs/paper_roughrooms_struct_dc_ba/checkpoints/last.ckpt
+input_las: data/A1-右-整体.las
+output_dir: outputs/paper_a1_right_official_spt
+experiment: semantic/roughrooms_transfer_multitask
+device: cuda
+max_points: 120000
+html_voxel: null
+save_lowres_html: true

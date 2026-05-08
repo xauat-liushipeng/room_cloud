@@ -1,0 +1,5 @@
+prediction_h5: third_party/superpoint_transformer/logs/roughrooms_multitask_nano_10ep_gpu_eval_track0b/predictions/test/0/batch_0.h5
+output_dir: outputs/official_spt_viz_batch0
+title: roughrooms_multitask_batch0
+max_points: 120000
+voxel: null

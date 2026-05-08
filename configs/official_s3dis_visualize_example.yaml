@@ -1,0 +1,6 @@
+prediction_h5: third_party/superpoint_transformer/logs/paper_s3dis_5c_pretrain_nano_eval/predictions/test/0/batch_0.h5
+output_dir: outputs/paper_s3dis_viz_batch0
+dataset: s3dis
+title: paper_s3dis_room_batch0
+max_points: 120000
+voxel: null

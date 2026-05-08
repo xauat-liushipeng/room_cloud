@@ -1,4 +1,4 @@
-input_path: A1-右-整体.las
+input_path: data/A1-右-整体.las
 output_dir: outputs/a1_right
 sample_seed: 42
 
@@ -43,11 +43,11 @@ boundary:
   chunk_size: 20000
 
 bim:
-  mesh_path: 十层土建模型/十层土建模型.fbx
+  mesh_path: data/十层土建模型/十层土建模型.fbx
   run_alignment: true
   sample_points: 200000
   icp_distance_threshold: 0.30
 
 evaluation:
-  reference_root: A1-右
+  reference_root: data/A1-右
   match_radius: 0.05
